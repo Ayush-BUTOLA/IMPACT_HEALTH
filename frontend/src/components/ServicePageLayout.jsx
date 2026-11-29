@@ -78,7 +78,7 @@ export default function ServicePageLayout({ service }) {
     title: f.title,
     description: f.description,
     icon: f.icon || "CheckCircle2",
-    image: service.image
+    image: f.image || service.image
   }));
 
   const benefitsList = service.benefits
