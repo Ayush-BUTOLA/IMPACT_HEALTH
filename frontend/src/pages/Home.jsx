@@ -9,6 +9,7 @@ import DoctorAvatar from '../components/DoctorAvatar';
 
 // Real Photos from Drive
 import drRomilLottaImg from '../assets/team/dr-romil-lotta-portrait.png';
+import virtualDoctorConsultationImg from '../assets/services/virtual-doctor-consultation.jpg';
 
 // Real Client Logos from Drive
 import zomatoLogo from '../assets/clients/corporate/zomato.png';
@@ -44,7 +45,7 @@ const services = [
     category: "Consultations & Care",
     title: "Inclinic & Virtual Doctor Consultations",
     desc: "Get unlimited doctor consultations both virtually over call and at clinic/hospital locations across 200+ network centers.",
-    image: "/png/070_experienced-medical-team.png",
+    image: virtualDoctorConsultationImg,
     alt: "Inclinic & Virtual Doctor Consultations"
   },
   {
